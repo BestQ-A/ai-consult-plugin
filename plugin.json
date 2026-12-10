@@ -5,11 +5,11 @@
   "version": "0.1.0",
   "description": "Consult external flagship AI models from any coding agent session: Cloud ChatGPT Pro via ChatGPT desktop CDP (9224) and Google Gemini Web via ego-browser, with non-blocking polling, file uploads, hard auth/CAPTCHA stop guards, and lossless SHA-256 Markdown harvest.",
   "author": {
-    "name": "whofly2016",
-    "url": "https://github.com/whofly2016"
+    "name": "BestQ-A",
+    "url": "https://github.com/BestQ-A"
   },
-  "homepage": "https://github.com/whofly2016/ai-consult-plugin",
-  "repository": "https://github.com/whofly2016/ai-consult-plugin",
+  "homepage": "https://github.com/BestQ-A/ai-consult-plugin",
+  "repository": "https://github.com/BestQ-A/ai-consult-plugin",
   "logo": "assets/icon.png",
   "license": "MIT",
   "keywords": [

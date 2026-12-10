@@ -3,8 +3,8 @@
   "name": "ai-consult-marketplace",
   "description": "Multi-harness agent plugin for consulting Cloud ChatGPT Pro (desktop CDP) and Google Gemini Web (ego-browser) with lossless SHA-256 Markdown harvest.",
   "owner": {
-    "name": "whofly2016",
-    "url": "https://github.com/whofly2016"
+    "name": "BestQ-A",
+    "url": "https://github.com/BestQ-A"
   },
   "metadata": {
     "description": "Consult external flagship models (ChatGPT Pro + Gemini Web) from Claude Code, Codex, OMP, Antigravity, and Cursor.",
@@ -18,10 +18,10 @@
       "description": "Two skills (chatgpt-pro-consult + gemini-web-consult) for automated second-opinion consulting and engineering sign-off via ChatGPT desktop CDP and Gemini web via ego-browser.",
       "category": "Developer Tools",
       "author": {
-        "name": "whofly2016",
-        "url": "https://github.com/whofly2016"
+        "name": "BestQ-A",
+        "url": "https://github.com/BestQ-A"
       },
-      "homepage": "https://github.com/whofly2016/ai-consult-plugin"
+      "homepage": "https://github.com/BestQ-A/ai-consult-plugin"
     }
   ]
 }

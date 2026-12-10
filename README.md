@@ -15,25 +15,25 @@ Both skills enforce hard safety rules: never read or copy cookies/credentials, n
 
 ### Claude Code
 ```bash
-claude plugin marketplace add whofly2016/ai-consult-plugin
+claude plugin marketplace add BestQ-A/ai-consult-plugin
 claude plugin install ai-consult@ai-consult-marketplace
 ```
 
 ### OMP (oh-my-pi)
 ```bash
-omp plugin marketplace add whofly2016/ai-consult-plugin
+omp plugin marketplace add BestQ-A/ai-consult-plugin
 omp plugin install ai-consult@ai-consult-marketplace
 ```
 
 ### Antigravity (AGY)
 Clone directly as a real directory (avoid Windows Directory Junctions in `~/.gemini/config/skills/`):
 ```bash
-git clone https://github.com/whofly2016/ai-consult-plugin.git ~/.gemini/config/plugins/ai-consult
+git clone https://github.com/BestQ-A/ai-consult-plugin.git ~/.gemini/config/plugins/ai-consult
 ```
 
 ### Codex / Cursor / Multi-Harness Local Sync
 ```bash
-git clone https://github.com/whofly2016/ai-consult-plugin.git
+git clone https://github.com/BestQ-A/ai-consult-plugin.git
 python ai-consult-plugin/scripts/install.py --all
 python ai-consult-plugin/scripts/install.py --doctor
 ```
