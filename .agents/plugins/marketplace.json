@@ -1,0 +1,20 @@
+{
+  "name": "ai-consult-marketplace",
+  "interface": {
+    "displayName": "AI Consult Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "ai-consult",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

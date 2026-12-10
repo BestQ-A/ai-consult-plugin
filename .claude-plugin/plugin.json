@@ -1,0 +1,21 @@
+{
+  "name": "ai-consult",
+  "version": "0.1.0",
+  "description": "Consult Cloud ChatGPT Pro (via ChatGPT desktop CDP 9224) and Google Gemini Web (via ego-browser) from coding agent sessions with non-blocking polling, hard auth/CAPTCHA stop guards, and lossless SHA-256 Markdown harvest.",
+  "author": {
+    "name": "whofly2016",
+    "url": "https://github.com/whofly2016"
+  },
+  "homepage": "https://github.com/whofly2016/ai-consult-plugin",
+  "repository": "https://github.com/whofly2016/ai-consult-plugin",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "chatgpt",
+    "gemini",
+    "ego-browser",
+    "cdp",
+    "code-review",
+    "second-opinion"
+  ]
+}

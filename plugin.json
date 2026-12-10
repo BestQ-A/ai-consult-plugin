@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-consult",
+  "displayName": "AI Consult (ChatGPT Pro + Gemini Web)",
+  "version": "0.1.0",
+  "description": "Consult external flagship AI models from any coding agent session: Cloud ChatGPT Pro via ChatGPT desktop CDP (9224) and Google Gemini Web via ego-browser, with non-blocking polling, file uploads, hard auth/CAPTCHA stop guards, and lossless SHA-256 Markdown harvest.",
+  "author": {
+    "name": "whofly2016",
+    "url": "https://github.com/whofly2016"
+  },
+  "homepage": "https://github.com/whofly2016/ai-consult-plugin",
+  "repository": "https://github.com/whofly2016/ai-consult-plugin",
+  "logo": "assets/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "chatgpt",
+    "chatgpt-pro",
+    "gemini",
+    "ego-browser",
+    "cdp",
+    "second-opinion",
+    "code-review",
+    "skills"
+  ],
+  "suggestedPrompts": [
+    "Consult ChatGPT Pro via chatgpt-pro-consult to audit this design and bundle",
+    "Ask Gemini 4 Carbon (High) via gemini-web-consult for a second-opinion review",
+    "Run a dual-model cross-audit in parallel using ChatGPT Pro and Gemini Web"
+  ]
+}

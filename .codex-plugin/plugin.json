@@ -1,0 +1,40 @@
+{
+  "name": "ai-consult",
+  "version": "0.1.0",
+  "description": "Consult Cloud ChatGPT Pro (desktop CDP 9224) and Google Gemini Web (ego-browser) with non-blocking polling, hard auth/CAPTCHA stop guards, and lossless SHA-256 Markdown harvest.",
+  "author": {
+    "name": "whofly2016",
+    "url": "https://github.com/whofly2016"
+  },
+  "homepage": "https://github.com/whofly2016/ai-consult-plugin",
+  "repository": "https://github.com/whofly2016/ai-consult-plugin",
+  "license": "MIT",
+  "keywords": [
+    "chatgpt",
+    "gemini",
+    "ego-browser",
+    "cdp",
+    "code-review",
+    "second-opinion"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI Consult",
+    "shortDescription": "Consult ChatGPT Pro and Gemini Web from any agent session",
+    "longDescription": "Two stdlib Python skills for cross-model consultation and adversarial review: chatgpt-pro-consult drives the ChatGPT desktop app over local CDP 9224, and gemini-web-consult drives Google Gemini web via ego-browser with non-destructive Markdown capture and SHA-256 provenance ledgers.",
+    "developerName": "whofly2016",
+    "websiteURL": "https://github.com/whofly2016/ai-consult-plugin",
+    "supportURL": "https://github.com/whofly2016/ai-consult-plugin/issues",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Consult ChatGPT Pro on this review packet and harvest the response with a SHA-256 ledger.",
+      "Ask Gemini 4 Carbon (High) via ego-browser for a second-opinion review."
+    ],
+    "logo": "./assets/icon.png"
+  }
+}

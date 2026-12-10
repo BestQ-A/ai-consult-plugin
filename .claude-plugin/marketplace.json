@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-consult-marketplace",
+  "description": "Multi-harness agent plugin for consulting Cloud ChatGPT Pro (desktop CDP) and Google Gemini Web (ego-browser) with lossless SHA-256 Markdown harvest.",
+  "owner": {
+    "name": "whofly2016",
+    "url": "https://github.com/whofly2016"
+  },
+  "metadata": {
+    "description": "Consult external flagship models (ChatGPT Pro + Gemini Web) from Claude Code, Codex, OMP, Antigravity, and Cursor.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-consult",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Two skills (chatgpt-pro-consult + gemini-web-consult) for automated second-opinion consulting and engineering sign-off via ChatGPT desktop CDP and Gemini web via ego-browser.",
+      "category": "Developer Tools",
+      "author": {
+        "name": "whofly2016",
+        "url": "https://github.com/whofly2016"
+      },
+      "homepage": "https://github.com/whofly2016/ai-consult-plugin"
+    }
+  ]
+}
